@@ -1,0 +1,10 @@
+{
+  "name": "composite-confidence-score",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Seven-axis confidence scoring plus a collinearity check for its composites.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
